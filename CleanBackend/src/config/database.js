@@ -22,7 +22,7 @@ const sequelize = new Sequelize(
 const ConectarDB = async () => {
   try {
     await sequelize.authenticate();
-    console.log(" Conexión establecida con la base de datos CleanSpace.");
+    console.log("Conexión establecida con la base de datos CleanSpace.");
   } catch (error) {
     console.error("Error al establecer la Conexión:", error.message);
   }

@@ -1,7 +1,7 @@
 import { DataTypes } from "sequelize";
 import { sequelize } from "../config/database.js";
 
-const Usuario = sequelize.define(
+const Usuarios = sequelize.define(
   "USUARIOS",
   {
     idUsuario: {
@@ -47,4 +47,4 @@ const Usuario = sequelize.define(
   },
 );
 
-export default Usuario;
+export default Usuarios;

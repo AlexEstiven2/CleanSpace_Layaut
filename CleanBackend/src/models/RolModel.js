@@ -1,7 +1,7 @@
 import { DataTypes } from "sequelize";
 import { sequelize } from "../config/database.js";
 
-const Rol = sequelize.define(
+const Roles = sequelize.define(
   "ROLES",
   {
     idRol: {
@@ -24,4 +24,4 @@ const Rol = sequelize.define(
   },
 );
 
-export default Rol;
+export default Roles;

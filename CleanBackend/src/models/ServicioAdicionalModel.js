@@ -1,7 +1,7 @@
 import { sequelize } from "../config/database.js";
 import { DataTypes } from "sequelize";
 
-const ServicioAdicional = sequelize.define(
+const ServiciosAdicionales = sequelize.define(
   "SERVICIOSADICIONALES",
   {
     idAdicional: {
@@ -34,4 +34,4 @@ const ServicioAdicional = sequelize.define(
   { tableName: "SERVICIOS_ADICIONALES" },
 );
 
-export default ServicioAdicional;
+export default ServiciosAdicionales;

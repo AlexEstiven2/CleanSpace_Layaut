@@ -1,7 +1,7 @@
 import { sequelize } from "../config/database.js";
 import { DataTypes } from "sequelize";
 
-const Direccion = sequelize.define(
+const Direcciones = sequelize.define(
   "DIRECCIONES",
   {
     idDireccion: {
@@ -30,4 +30,4 @@ const Direccion = sequelize.define(
   { tableName: "DIRECCIONES" },
 );
 
-export default Direccion;
+export default Direcciones;

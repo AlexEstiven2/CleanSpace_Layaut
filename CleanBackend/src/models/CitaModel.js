@@ -1,7 +1,7 @@
 import { DataTypes } from "sequelize";
 import { sequelize } from "../config/database.js";
 
-const Cita = sequelize.define(
+const Citas = sequelize.define(
   "CITAS",
   {
     idCita: {
@@ -50,4 +50,4 @@ const Cita = sequelize.define(
   { tableName: "CITAS" },
 );
 
-export default Cita;
+export default Citas;

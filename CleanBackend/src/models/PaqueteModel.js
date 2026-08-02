@@ -1,7 +1,7 @@
 import { sequelize } from "../config/database.js";
 import { DataTypes } from "sequelize";
 
-const Paquete = sequelize.define(
+const Paquetes = sequelize.define(
   "PAQUETES",
   {
     idPaquete: {
@@ -38,4 +38,4 @@ const Paquete = sequelize.define(
   { tableName: "PAQUETES" },
 );
 
-export default Paquete;
+export default Paquetes;
